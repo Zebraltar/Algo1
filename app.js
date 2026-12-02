@@ -13,7 +13,10 @@ let reponseJoueur = prompt("A quel endroit commence t-on les etudes secondaires 
  // 
 let bonneReponse = "Au collège"
 
-if reponseJoueur = "Au collège"
-alert("Bravo, bonne réponse !")
+if reponseJoueur = "Au collège"{
+    alert=("Bravo, bonne réponse !")
 else 
-alert("Dommage, mauvaise réponse !")
+    alert=("Dommage, mauvaise réponse !")
+
+}
+
